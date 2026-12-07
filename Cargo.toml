@@ -1,6 +1,6 @@
 [package]
 name = "zorite-markdown"
-version = "0.10.2"
+version = "0.10.3"
 edition = "2024"
 description = "A Markdown reading view for GPUI: wrapped text, clickable links and wiki-links, tables, alerts, images, and right-to-left text."
 license = "MIT"
@@ -24,7 +24,7 @@ markdown = { version = "1", optional = true }
 # slicing the already-reordered glyph run, which puts an RTL paragraph's
 # last words in its first row; `RtlText` breaks the text instead. A leaf
 # utility crate, depended on by both renderers.
-gpui-bidi = { version = "0.1", optional = true }
+gpui-bidi = { version = "0.1.3", optional = true }
 
 # docs.rs builds with every feature so the whole API is documented.
 [package.metadata.docs.rs]
